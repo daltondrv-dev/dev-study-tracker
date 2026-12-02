@@ -1,6 +1,6 @@
 # Dev Study Tracker
 
-Aplicação web para organizar um grupo de estudos de desenvolvimento de software e acompanhar a conclusão dos temas ao longo de 16 semanas.
+Plataforma interativa de acompanhamento de estudos em desenvolvimento de software. A aplicação web organiza um grupo de estudos e permite acompanhar a conclusão dos temas ao longo de 16 semanas.
 
 ## Objetivo e contexto
 
